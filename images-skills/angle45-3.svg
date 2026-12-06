@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -64 1135 413" width="1135" height="413" font-family="Segoe UI, Arial, sans-serif">
+<title>Straighten, stop inside the lines, not overhanging</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker></defs>
+<rect x="-240" y="-64" width="1135" height="413" fill="#eceff3"/>
+<rect x="-240.0" y="-64.0" width="1135.4" height="64.0" fill="#ddd6c6"/><rect x="-240.0" y="-6.0" width="1135.4" height="6.0" fill="#8a9099"/><text x="-228.0" y="-40.0" font-size="13" fill="#6b6255">Footpath / kerb</text><line x1="0.0" y1="0.0" x2="-152.7" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="147.1" y1="0.0" x2="-5.7" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="294.2" y1="0.0" x2="141.4" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="441.2" y1="0.0" x2="288.5" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="588.3" y1="0.0" x2="435.6" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="735.4" y1="0.0" x2="582.7" y2="152.7" stroke="#ffffff" stroke-width="4"/><g opacity="1.0">
+<polygon points="-116.7,139.3 10.6,12.0 61.5,62.9 -65.7,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(-65.7,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g><g opacity="1.0">
+<polygon points="30.4,139.3 157.7,12.0 208.6,62.9 81.3,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(81.3,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g><g opacity="1.0">
+<polygon points="324.6,139.3 451.9,12.0 502.8,62.9 375.5,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(375.5,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g><g opacity="1.0">
+<polygon points="471.7,139.3 598.9,12.0 649.9,62.9 522.6,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(522.6,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g>
+<g opacity="0.3">
+<polygon points="105.1,211.7 232.4,84.4 283.3,135.3 156.0,262.6" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(156.0,211.7) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-37.6)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-37.6)"/>
+</g>
+</g>
+<path d="M194.2,173.5 L195.9,171.8 L197.6,170.1 L199.3,168.4 L201.0,166.7 L202.7,165.0 L204.4,163.3 L206.1,161.6 L207.8,159.9 L209.5,158.2 L211.2,156.5 L212.8,154.8 L214.5,153.2 L216.2,151.5 L217.9,149.8 L219.6,148.1 L221.3,146.4 L223.0,144.7 L224.7,143.0 L226.4,141.3 L228.1,139.6 L229.8,137.9 L231.5,136.2 L233.2,134.5 L234.9,132.8 L236.6,131.1 L238.3,129.4 L240.0,127.7 L241.7,126.0 L243.4,124.3 L245.1,122.6 L246.8,120.9 L248.5,119.2 L250.2,117.5 L251.9,115.8 L253.6,114.1 L255.3,112.4 L257.0,110.7 L258.7,109.0 L260.4,107.3 L262.1,105.6 L263.8,103.9 L265.5,102.2 L266.6,101.1" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<g opacity="1.0">
+<polygon points="177.5,139.3 304.8,12.0 355.7,62.9 228.4,190.2" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(228.4,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g>
+<g transform="translate(745.3910524340095,322.73506473629425)"><circle r="13" fill="none" stroke="#1f2937" stroke-width="3"/><circle r="3" fill="#1f2937"/><path d="M-13,0 H13 M0,3 V13" stroke="#1f2937" stroke-width="3"/><text x="22" y="5" font-size="15" font-weight="600" fill="#1f2937">Straight</text></g>
+</svg>

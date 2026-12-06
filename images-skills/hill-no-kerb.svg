@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -64 420 240" width="420" height="240" font-family="Segoe UI, Arial, sans-serif">
+<title>No kerb: wheels towards the roadside (left)</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker></defs>
+<rect x="-60" y="-64" width="420" height="240" fill="#eceff3"/>
+<rect x="-60.0" y="-64.0" width="420.0" height="64.0" fill="#c9d8b6"/><text x="-48.0" y="-40.0" font-size="13" fill="#4d5b3a">Grass / gravel verge (no kerb)</text><defs><marker id="up" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs><line x1="224.0" y1="140.0" x2="336.0" y2="140.0" stroke="#2563eb" stroke-width="4" marker-end="url(#up)"/><text x="280.0" y="130" text-anchor="middle" font-size="14" font-weight="600" fill="#2563eb">uphill</text>
+
+<g opacity="1.0">
+<polygon points="44.0,12.0 224.0,12.0 224.0,84.0 44.0,84.0" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(80.0,48.0) rotate(0.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-37.6)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-37.6)"/>
+</g>
+</g>
+<g opacity="0.8"><path d="M80.0,48.0 L77.6,48.0 L75.2,47.9 L72.8,47.8 L70.4,47.7 L68.0,47.5 L65.6,47.3 L63.2,47.0 L60.9,46.7 L58.5,46.4 L56.1,46.0 L53.7,45.6 L51.4,45.1 L49.0,44.6 L46.7,44.1 L44.4,43.5 L42.1,42.9 L39.8,42.2 L37.5,41.5 L35.2,40.8 L32.9,40.0 L32.9,40.0" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/></g><text x="20.9" y="44.0" text-anchor="end" font-size="14" font-weight="600" fill="#e11d48">if it rolls</text>
+</svg>

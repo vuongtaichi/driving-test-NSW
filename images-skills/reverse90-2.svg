@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -64 960 452" width="960" height="452" font-family="Segoe UI, Arial, sans-serif">
+<title>Look all round, full left lock, reverse slowly</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker></defs>
+<rect x="-120" y="-64" width="960" height="452" fill="#eceff3"/>
+<rect x="-120.0" y="-64.0" width="960.0" height="64.0" fill="#ddd6c6"/><rect x="-120.0" y="-6.0" width="960.0" height="6.0" fill="#8a9099"/><text x="-108.0" y="-40.0" font-size="13" fill="#6b6255">Footpath / kerb</text><rect x="-9999" y="0" width="0" height="0"/><line x1="0.0" y1="0.0" x2="0.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="104.0" y1="0.0" x2="104.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="208.0" y1="0.0" x2="208.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="312.0" y1="0.0" x2="312.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="416.0" y1="0.0" x2="416.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="520.0" y1="0.0" x2="520.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><rect x="16.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/><rect x="120.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/><rect x="328.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/><rect x="432.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/>
+<g opacity="0.3">
+<polygon points="364.4,256.0 544.4,256.0 544.4,328.0 364.4,328.0" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(400.4,292.0) rotate(0.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g>
+<path d="M454.4,292.0 L452.0,292.9 L449.6,293.8 L447.1,294.6 L444.7,295.4 L442.2,296.1 L439.7,296.8 L437.2,297.5 L434.7,298.1 L432.2,298.7 L429.7,299.2 L427.2,299.7 L424.7,300.2 L422.1,300.6 L419.6,300.9 L417.0,301.2 L414.4,301.5 L411.9,301.7 L409.3,301.9 L406.7,302.0 L404.2,302.1 L401.6,302.2 L399.0,302.2 L396.4,302.2 L393.9,302.1 L391.3,301.9 L388.7,301.8 L386.2,301.6 L383.6,301.3 L381.0,301.0 L378.5,300.7 L376.0,300.3 L373.4,299.8 L370.9,299.3 L368.4,298.8 L365.8,298.3 L363.3,297.7 L360.9,297.0 L358.4,296.3 L355.9,295.6 L353.5,294.8 L351.0,294.0 L348.6,293.1 L346.2,292.2 L343.8,291.3 L341.4,290.3 L339.0,289.3 L336.7,288.2 L334.4,287.1 L332.1,286.0 L329.8,284.8 L327.5,283.5 L325.3,282.3 L323.0,281.0 L320.8,279.6 L318.7,278.3 L316.5,276.9 L314.4,275.4 L312.3,273.9 L310.2,272.4 L308.2,270.8 L306.1,269.3 L304.1,267.6 L302.2,266.0 L300.2,264.3 L298.3,262.5 L296.4,260.8 L294.6,259.0 L292.8,257.2 L291.0,255.3 L289.2,253.4 L287.5,251.5 L285.8,249.6 L284.2,247.6 L282.5,245.6 L281.0,243.6 L279.4,241.5 L277.9,239.4 L276.4,237.3 L275.0,235.2 L273.5,233.0 L272.2,230.9 L270.8,228.7 L269.5,226.4 L268.3,224.2 L267.1,221.9 L265.9,219.6 L264.8,217.3 L263.7,215.0 L262.6,212.7 L261.6,210.3 L260.6,207.9 L260.0,206.3" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<g opacity="1.0">
+<polygon points="296.0,116.3 296.0,296.3 224.0,296.3 224.0,116.3" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(260.0,152.3) rotate(90.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-37.6)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-37.6)"/>
+</g>
+</g>
+<g transform="translate(690.0,362.00000000000006)"><circle r="13" fill="none" stroke="#1f2937" stroke-width="3"/><circle r="3" fill="#1f2937"/><path d="M-13,0 H13 M0,3 V13" stroke="#1f2937" stroke-width="3"/><text x="22" y="5" font-size="15" font-weight="600" fill="#1f2937">Full left</text></g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -64 1135 413" width="1135" height="413" font-family="Segoe UI, Arial, sans-serif">
+<title>Check the sign; mirrors, signal left, slow down, leave side room</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker></defs>
+<rect x="-240" y="-64" width="1135" height="413" fill="#eceff3"/>
+<rect x="-240.0" y="-64.0" width="1135.4" height="64.0" fill="#ddd6c6"/><rect x="-240.0" y="-6.0" width="1135.4" height="6.0" fill="#8a9099"/><text x="-228.0" y="-40.0" font-size="13" fill="#6b6255">Footpath / kerb</text><line x1="0.0" y1="0.0" x2="-152.7" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="147.1" y1="0.0" x2="-5.7" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="294.2" y1="0.0" x2="141.4" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="441.2" y1="0.0" x2="288.5" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="588.3" y1="0.0" x2="435.6" y2="152.7" stroke="#ffffff" stroke-width="4"/><line x1="735.4" y1="0.0" x2="582.7" y2="152.7" stroke="#ffffff" stroke-width="4"/><g opacity="1.0">
+<polygon points="-116.7,139.3 10.6,12.0 61.5,62.9 -65.7,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(-65.7,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g><g opacity="1.0">
+<polygon points="30.4,139.3 157.7,12.0 208.6,62.9 81.3,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(81.3,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g><g opacity="1.0">
+<polygon points="324.6,139.3 451.9,12.0 502.8,62.9 375.5,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(375.5,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g><g opacity="1.0">
+<polygon points="471.7,139.3 598.9,12.0 649.9,62.9 522.6,190.2" fill="#aab2bf" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(522.6,139.3) rotate(-45.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g>
+<g opacity="0.3">
+<polygon points="-259.4,216.7 -79.4,216.7 -79.4,288.7 -259.4,288.7" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(-223.4,252.7) rotate(0.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g>
+<path d="M-169.4,252.7 L-167.0,252.7 L-164.6,252.7 L-162.2,252.7 L-159.8,252.7 L-157.4,252.7 L-155.0,252.7 L-152.6,252.7 L-150.2,252.7 L-147.8,252.7 L-145.4,252.7 L-143.0,252.7 L-140.6,252.7 L-138.2,252.7 L-135.8,252.7 L-133.4,252.7 L-131.0,252.7 L-128.6,252.7 L-126.2,252.7 L-123.8,252.7 L-121.4,252.7 L-119.0,252.7 L-116.6,252.7 L-114.2,252.7 L-111.8,252.7 L-109.4,252.7 L-107.0,252.7 L-104.6,252.7 L-102.2,252.7 L-99.8,252.7 L-97.4,252.7 L-95.0,252.7 L-92.6,252.7 L-90.2,252.7 L-87.8,252.7 L-85.4,252.7 L-83.0,252.7 L-80.6,252.7 L-78.2,252.7 L-75.8,252.7 L-73.4,252.7 L-71.0,252.7 L-68.6,252.7 L-66.2,252.7 L-63.8,252.7 L-61.4,252.7 L-59.0,252.7 L-56.6,252.7 L-54.2,252.7 L-51.8,252.7 L-49.4,252.7 L-47.0,252.7 L-44.6,252.7 L-42.2,252.7 L-39.8,252.7 L-37.4,252.7 L-35.0,252.7 L-32.6,252.7 L-30.2,252.7 L-27.8,252.7 L-25.4,252.7 L-23.0,252.7 L-20.6,252.7 L-18.2,252.7 L-15.8,252.7 L-13.4,252.7 L-11.0,252.7 L-8.6,252.7 L-6.2,252.7 L-3.8,252.7 L-1.4,252.7 L1.0,252.7 L3.4,252.7 L5.8,252.7 L8.2,252.7 L10.6,252.7 L13.0,252.7 L15.4,252.7 L17.8,252.7 L20.2,252.7 L22.6,252.7 L25.0,252.7 L27.4,252.7 L29.8,252.7 L32.2,252.7 L34.6,252.7 L37.0,252.7 L39.4,252.7 L41.8,252.7 L44.2,252.7 L46.6,252.7 L49.0,252.7 L51.4,252.7 L53.8,252.7 L56.2,252.7 L58.6,252.7 L61.0,252.7 L63.4,252.7 L65.8,252.7 L68.2,252.7 L70.6,252.7 L73.0,252.7 L75.4,252.7 L77.8,252.7 L80.2,252.7 L82.6,252.7 L85.0,252.7 L87.4,252.7 L89.8,252.7 L92.2,252.7 L94.6,252.7 L97.0,252.7 L99.4,252.7 L101.8,252.7 L104.2,252.7 L106.6,252.7 L109.0,252.7 L110.6,252.7" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<g opacity="1.0">
+<polygon points="20.6,216.7 200.6,216.7 200.6,288.7 20.6,288.7" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(56.6,252.7) rotate(0.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+<circle cx="-31.2" cy="-32.0" r="5" fill="#ff8a00" stroke="#1f2937" stroke-width="1"/>
+<circle cx="139.2" cy="-32.0" r="5" fill="#ff8a00" stroke="#1f2937" stroke-width="1"/>
+</g>
+</g>
+
+</svg>

@@ -6,6 +6,7 @@
   var ALL = window.QUESTIONS || [];
   var HANDBOOK = window.HANDBOOK || [];
   var GUIDE = window.GUIDE || [];
+  var SKILLS = window.SKILLS || [];
   var MOCK_SIZE = 45;      // questions in a mock test
   var MOCK_PASS = 41;      // correct answers needed to pass
   var LETTERS = ['A', 'B', 'C', 'D'];
@@ -29,10 +30,13 @@
 
   /* ---------------- storage ---------------- */
 
+  // book tabs -> the store key remembering each one's open subsection
+  var BOOK_TABS = { handbook: 'hbSel', guide: 'gdSel', skills: 'skSel' };
+
   var store = load();
 
   function load() {
-    var blank = { stats: {}, fav: [], shuffle: false, tab: 'dkt', hbSel: null, gdSel: null };
+    var blank = { stats: {}, fav: [], shuffle: false, tab: 'dkt', hbSel: null, gdSel: null, skSel: null };
     try {
       var raw = localStorage.getItem(STORE_KEY);
       if (!raw) return blank;
@@ -41,9 +45,10 @@
         stats: parsed.stats || {},
         fav: parsed.fav || [],
         shuffle: !!parsed.shuffle,
-        tab: (parsed.tab === 'handbook' || parsed.tab === 'guide') ? parsed.tab : 'dkt',
+        tab: BOOK_TABS[parsed.tab] ? parsed.tab : 'dkt',
         hbSel: typeof parsed.hbSel === 'string' ? parsed.hbSel : null,
-        gdSel: typeof parsed.gdSel === 'string' ? parsed.gdSel : null
+        gdSel: typeof parsed.gdSel === 'string' ? parsed.gdSel : null,
+        skSel: typeof parsed.skSel === 'string' ? parsed.skSel : null
       };
     } catch (err) {
       return blank;
@@ -340,6 +345,7 @@
   function tabTitle(tab) {
     if (tab === 'handbook') return 'Road User Handbook';
     if (tab === 'guide') return 'Guide to the Driving Test';
+    if (tab === 'skills') return 'Driving Skills';
     return 'DKT Practice';
   }
 
@@ -348,11 +354,11 @@
   // and which remembered selection key it reads/writes, so only one book tab is ever
   // rendered into that shared DOM at a time.
   function currentBook() {
-    return store.tab === 'guide' ? GUIDE : HANDBOOK;
+    return store.tab === 'guide' ? GUIDE : store.tab === 'skills' ? SKILLS : HANDBOOK;
   }
 
   function currentSelKey() {
-    return store.tab === 'guide' ? 'gdSel' : 'hbSel';
+    return BOOK_TABS[store.tab] || 'hbSel';
   }
 
   // A chapter's displayed number is its array position by default, but a
@@ -363,7 +369,7 @@
   }
 
   function showTab(tab) {
-    store.tab = (tab === 'handbook' || tab === 'guide') ? tab : 'dkt';
+    store.tab = BOOK_TABS[tab] ? tab : 'dkt';
     save();
     var isBook = store.tab !== 'dkt';
     $('home-dkt').hidden = store.tab !== 'dkt';
@@ -1140,7 +1146,7 @@
 
   $('btn-reset').addEventListener('click', function () {
     if (!window.confirm('Clear all your answers, stats and favourites?')) return;
-    store = { stats: {}, fav: [], shuffle: store.shuffle, tab: store.tab, hbSel: store.hbSel, gdSel: store.gdSel };
+    store = { stats: {}, fav: [], shuffle: store.shuffle, tab: store.tab, hbSel: store.hbSel, gdSel: store.gdSel, skSel: store.skSel };
     save();
     renderHome();
   });

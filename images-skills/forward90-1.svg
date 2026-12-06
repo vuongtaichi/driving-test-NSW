@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -64 880 628" width="880" height="628" font-family="Segoe UI, Arial, sans-serif">
+<title>Mirrors, signal left, slow right down; keep a wide gap</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker></defs>
+<rect x="-120" y="-64" width="880" height="628" fill="#eceff3"/>
+<rect x="-120.0" y="-64.0" width="880.0" height="64.0" fill="#ddd6c6"/><rect x="-120.0" y="-6.0" width="880.0" height="6.0" fill="#8a9099"/><text x="-108.0" y="-40.0" font-size="13" fill="#6b6255">Footpath / kerb</text><rect x="-9999" y="0" width="0" height="0"/><line x1="0.0" y1="0.0" x2="0.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="104.0" y1="0.0" x2="104.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="208.0" y1="0.0" x2="208.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="312.0" y1="0.0" x2="312.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="416.0" y1="0.0" x2="416.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><line x1="520.0" y1="0.0" x2="520.0" y2="216.0" stroke="#ffffff" stroke-width="4"/><rect x="16.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/><rect x="120.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/><rect x="328.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/><rect x="432.0" y="12.0" width="72.0" height="180.0" rx="8" fill="#aab2bf" stroke="#6b7280" stroke-width="1.5"/>
+<g opacity="0.3">
+<polygon points="-156.4,424.0 23.6,424.0 23.6,496.0 -156.4,496.0" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(-120.4,460.0) rotate(0.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+</g>
+</g>
+<path d="M-66.4,460.0 L-64.0,460.0 L-61.6,460.0 L-59.2,460.0 L-56.8,460.0 L-54.4,460.0 L-52.0,460.0 L-49.6,460.0 L-47.2,460.0 L-44.8,460.0 L-42.4,460.0 L-40.0,460.0 L-37.6,460.0 L-35.2,460.0 L-32.8,460.0 L-30.4,460.0 L-28.0,460.0 L-25.6,460.0 L-23.2,460.0 L-20.8,460.0 L-18.4,460.0 L-16.0,460.0 L-13.6,460.0 L-11.2,460.0 L-8.8,460.0 L-6.4,460.0 L-4.0,460.0 L-1.6,460.0 L0.8,460.0 L3.2,460.0 L5.6,460.0 L8.0,460.0 L10.4,460.0 L12.8,460.0 L15.2,460.0 L17.6,460.0 L20.0,460.0 L22.4,460.0 L24.8,460.0 L27.2,460.0 L29.6,460.0 L32.0,460.0 L34.4,460.0 L36.8,460.0 L39.2,460.0 L41.6,460.0 L44.0,460.0 L46.4,460.0 L48.8,460.0 L51.2,460.0 L53.6,460.0 L56.0,460.0 L58.4,460.0 L60.8,460.0 L63.2,460.0 L65.6,460.0 L68.0,460.0 L70.4,460.0 L72.8,460.0 L75.2,460.0 L77.6,460.0 L80.0,460.0 L82.4,460.0 L84.8,460.0 L87.2,460.0 L89.6,460.0 L92.0,460.0 L94.4,460.0 L96.8,460.0 L99.2,460.0 L101.6,460.0 L104.0,460.0 L106.4,460.0 L108.8,460.0 L111.2,460.0 L113.6,460.0 L116.0,460.0 L118.4,460.0 L120.8,460.0 L123.2,460.0 L125.6,460.0 L128.0,460.0 L130.4,460.0 L132.8,460.0 L135.2,460.0 L137.6,460.0 L140.0,460.0 L142.4,460.0 L144.8,460.0 L147.2,460.0 L149.6,460.0 L152.0,460.0 L154.4,460.0 L156.8,460.0 L159.2,460.0 L161.6,460.0 L164.0,460.0 L166.4,460.0 L168.8,460.0 L171.2,460.0 L173.6,460.0 L173.6,460.0" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<g opacity="1.0">
+<polygon points="83.6,424.0 263.6,424.0 263.6,496.0 83.6,496.0" fill="#ffc400" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(119.6,460.0) rotate(0.00)">
+<rect x="94.0" y="-28.8" width="20.0" height="57.6" rx="4" fill="#1f2937" opacity="0.75"/>
+<rect x="-22.0" y="-26.4" width="12.0" height="52.8" rx="3" fill="#1f2937" opacity="0.45"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,-31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(0.0,31.2) rotate(0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,-31.2) rotate(-0.0)"/>
+<rect x="-13.2" y="-4.4" width="26.4" height="8.8" rx="2" fill="#1f2937" transform="translate(108.0,31.2) rotate(-0.0)"/>
+<circle cx="-31.2" cy="-32.0" r="5" fill="#ff8a00" stroke="#1f2937" stroke-width="1"/>
+<circle cx="139.2" cy="-32.0" r="5" fill="#ff8a00" stroke="#1f2937" stroke-width="1"/>
+</g>
+</g>
+
+</svg>
